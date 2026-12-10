@@ -1,0 +1,59 @@
+name: New entry suggestion
+description: Suggest a product, website, game, or creator experiment for the list.
+title: "[Entry] "
+labels: ["new-entry"]
+body:
+  - type: input
+    id: project-name
+    attributes:
+      label: Project name
+      description: What is the project called?
+      placeholder: Project name
+    validations:
+      required: true
+  - type: input
+    id: project-url
+    attributes:
+      label: Project URL
+      description: Link to the repository, product page, demo, or original showcase.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Live2D studio or tool
+        - Creator showcase
+        - Website or interactive experiment
+        - Game or game-asset experiment
+        - Adjacent ecosystem (not Nano Banana 3)
+    validations:
+      required: true
+  - type: textarea
+    id: nb3-usage
+    attributes:
+      label: How does it use Nano Banana 3?
+      description: Explain the verifiable role of Nano Banana 3 in the workflow.
+    validations:
+      required: true
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Live2D compatibility
+      description: State whether this uses official Live2D/Cubism or a custom Live2D-style renderer.
+    validations:
+      required: true
+  - type: textarea
+    id: popularity
+    attributes:
+      label: Popularity evidence
+      description: Include GitHub stars, social engagement, or other evidence with a source and date. If unavailable, say so.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional notes
+      description: License, pricing, export formats, or other useful context.
